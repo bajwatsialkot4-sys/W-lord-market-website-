@@ -4,7 +4,7 @@ import ReactDOM from 'react-dom/client';
 import { HelmetProvider } from 'react-helmet-async';
 import './index.css';
 import App from './App';
-import { StoreProvider } from './context/StoreContext';
+import { StoreProvider } from './StoreContext';
 // @ts-ignore - virtual module handled by vite-plugin-pwa
 import { registerSW } from 'virtual:pwa-register';
 
